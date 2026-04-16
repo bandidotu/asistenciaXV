@@ -1,0 +1,43 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f4f4f4;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+#btn-asistir {
+    background-color: #8A9A5B; /* Verde Cemento / Sage Green */
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+#btn-asistir:hover {
+    background-color: #76864d;
+    transform: scale(1.05);
+}
+
+#btn-asistir:disabled {
+    background-color: #aeb6bf;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.mensaje {
+    margin-top: 20px;
+    color: #4a4a4a;
+    font-weight: bold;
+    font-size: 1.1rem;
+}

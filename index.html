@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmación de Asistencia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div id="status-container">
+            <form id="form-asistencia">
+                <input type="hidden" name="access_key" value="9a7f7564-f9cd-4a7a-baaf-1d45e5948be5">
+                <input type="hidden" name="subject" value="Nueva confirmación de asistencia">
+                
+                <input type="hidden" name="metadata_dispositivo" id="meta_dispositivo">
+                <input type="hidden" name="metadata_resolucion" id="meta_resolucion">
+                <input type="hidden" name="metadata_idioma" id="meta_idioma">
+                <input type="hidden" name="metadata_timezone" id="meta_timezone">
+                <input type="hidden" name="metadata_fingerprint" id="meta_fingerprint">
+                <input type="hidden" name="metadata_conexion" id="meta_conexion">
+                
+                <button type="submit" id="btn-asistir">Asistiré</button>
+            </form>
+        </div>
+        <p id="mensaje" class="mensaje"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
